@@ -1,0 +1,14 @@
+new folder 
+open with cmd
+> docker --version
+> docker images
+> notepad abc.txt (makes np file)
+> docker build -t img1 -f abc.txt . (builds image)
+> docker img
+> docker run -it img1 (will be in docker container)
+
+>ls
+>pwd
+>mkdir new cd new
+>touch abc.txt 
+>ls

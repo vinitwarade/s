@@ -1,0 +1,59 @@
+selenium ide 
+open click test add give name
+calculator url in target url left bottom
+
+
+selenium eclipse 
+add selenium dependencies 4.25.0 in pom.xml
+make class in test 
+psv main
+// Launch browser
+        WebDriver driver = new ChromeDriver();
+
+        // Maximize window
+        driver.manage().window().maximize();
+
+        // Implicit wait
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+        // Launch URL
+        driver.get("https://www.google.com");
+
+        // Locate element using name locator
+        WebElement searchBox = driver.findElement(By.name("q"));
+
+        // Send keys
+        searchBox.sendKeys("Selenium WebDriver");
+
+        // Get attribute
+        searchBox.getAttribute("value");
+
+        // Clear textbox
+        searchBox.clear();
+
+        // Locate element using XPath
+        WebElement element = driver.findElement(By.xpath("//body"));
+
+        // Check element status
+        element.isDisplayed();
+        element.isEnabled();
+        element.isSelected();
+
+        // Actions class
+        Actions action = new Actions(driver);
+        action.moveToElement(element).perform();
+
+        // Thread sleep
+        Thread.sleep(2000);
+
+        // Alert handling (example)
+        try {
+            Alert alert = driver.switchTo().alert();
+            alert.accept();
+            alert.dismiss();
+        } catch (Exception e) {
+            // No alert present
+        }
+
+        // Close browser
+        driver.quit();
